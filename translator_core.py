@@ -47,7 +47,7 @@ class LanguageTranslator:
             gen_length = max(2, math.ceil(len(jp_read) * 2))
             while True:
                 new_word = self.generator.generate_word(gen_length)
-                if re.search(r'[aioeo]',new_word):
+                if re.search(r'[aiueo]',new_word):
                     break
             
             # 辞書に保存
